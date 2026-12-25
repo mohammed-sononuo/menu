@@ -68,23 +68,22 @@ window.MENU = {
       ]
     },
     {
-      id: "hot", tab: "drinks", ar: "مشروبات ساخنة", en: "Hot Drinks", icon: "i-cup", type: "sized",
-      sizes: ["M", "L"],
+      id: "hot", tab: "drinks", ar: "مشروبات ساخنة", en: "Hot Drinks", icon: "i-cup", type: "single",
       items: [
-        { en: "Espresso", art: "espresso", prices: [7, 10] },
-        { en: "Espresso Macchiato", art: "macchiato", prices: [7, 10] },
-        { en: "Americano", art: "americano", prices: [8, 12] },
-        { en: "Cortado", art: "cortado", prices: [8, 12] },
-        { en: "Flat White", art: "flat-white", prices: [8, 12] },
-        { en: "Cappuccino", art: "cappuccino", prices: [8, 12] },
-        { en: "Latte", art: "latte", prices: [8, 12] },
-        { en: "Dark Mocha", art: "mocha", prices: [10, 14] },
-        { en: "White Mocha", art: "white-mocha", prices: [10, 14] },
-        { en: "Spanish Latte", art: "spanish-latte", prices: [10, 14] },
-        { en: "Pistachio Latte", art: "pistachio-latte", prices: [10, 14] },
-        { en: "Caramel Latte", art: "caramel-latte", prices: [10, 14] },
-        { en: "Salted Caramel", art: "caramel-latte", prices: [10, 14] },
-        { en: "Hot Chocolate", art: "hot-chocolate", prices: [10, 14] }
+        { en: "Espresso", art: "espresso", price: 10 },
+        { en: "Espresso Macchiato", art: "macchiato", price: 10 },
+        { en: "Americano", art: "americano", price: 12 },
+        { en: "Cortado", art: "cortado", price: 12 },
+        { en: "Flat White", art: "flat-white", price: 12 },
+        { en: "Cappuccino", art: "cappuccino", price: 14 },
+        { en: "Latte", art: "latte", price: 12 },
+        { en: "Dark Mocha", art: "mocha", price: 14 },
+        { en: "White Mocha", art: "white-mocha", price: 14 },
+        { en: "Spanish Latte", art: "spanish-latte", price: 14 },
+        { en: "Pistachio Latte", art: "pistachio-latte", price: 14 },
+        { en: "Caramel Latte", art: "caramel-latte", price: 14 },
+        { en: "Salted Caramel", art: "caramel-latte", price: 14 },
+        { en: "Hot Chocolate", art: "hot-chocolate", price: 14 }
       ]
     },
     {
