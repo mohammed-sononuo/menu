@@ -69,7 +69,6 @@ window.MENU = {
     },
     {
       id: "hot", tab: "drinks", ar: "مشروبات ساخنة", en: "Hot Drinks", icon: "i-cup", type: "single",
-      addonsTop: true, // الإضافات بتظهر فوق الأصناف
       addons: [{ ar: "إضافة حليب لاكتوز", price: 3 }],
       items: [
         { en: "Espresso", art: "espresso", price: 10 },
