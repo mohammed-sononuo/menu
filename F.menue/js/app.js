@@ -58,7 +58,7 @@
   function itemCards(sec) {
     return '<div class="igrid">' + sec.items.map(function (it) {
       var prices = "";
-      if (sec.type === "single") {
+      if (it.price != null) {
         prices = '<span class="i-one num">' + it.price + "</span>";
       } else if (sec.type === "sized") {
         prices = sec.sizes.map(function (sz, i) {
@@ -102,11 +102,13 @@
       return '<span class="sz' + hl(i) + '" role="columnheader">' + s + "</span>";
     }).join("") + "</div>";
     var rows = sec.items.map(function (it) {
-      return '<div class="srow" role="row">' + names(it) + it.prices.map(function (p, i) {
+      return '<div class="srow" role="row">' + names(it) + (it.price != null
+        ? '<span class="sp num" role="cell" style="grid-column:span ' + sec.sizes.length + '">' + it.price + "</span>"
+        : it.prices.map(function (p, i) {
         return p == null
           ? '<span class="sp dash" role="cell" aria-label="غير متوفر">—</span>'
           : '<span class="sp num' + hl(i) + '" role="cell">' + p + "</span>";
-      }).join("") + "</div>";
+      }).join("")) + "</div>";
     }).join("");
     return '<div class="panel"><div class="stable" style="--n:' + sec.sizes.length + '" role="table">' +
       head + rows + "</div></div>";
