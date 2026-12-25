@@ -136,7 +136,7 @@
   }
 
   function addons(sec) {
-    return '<div class="addons"><h3 class="addons-title">إضافات</h3><div class="panel"><ul class="plist">' +
+    return '<div class="addons' + (sec.addonsTop ? " addons--top" : "") + '"><h3 class="addons-title">إضافات</h3><div class="panel"><ul class="plist">' +
       sec.addons.map(function (a) {
         return '<li class="pitem">' + names(a) + '<span class="leader" aria-hidden="true"></span>' +
           '<span class="price">+' + a.price + "</span></li>";
@@ -150,7 +150,7 @@
     else body = '<div class="v-cards">' + itemCards(sec) + '</div><div class="v-list">' +
       (sec.type === "single" ? priceList(sec) : sizeTable(sec)) + "</div>";
     if (sec.studentDiscount) body = studentPromo(sec) + body;
-    if (sec.addons) body += addons(sec);
+    if (sec.addons) body = sec.addonsTop ? addons(sec) + body : body + addons(sec);
 
     return '<section class="section reveal' + (sec.signature ? " section--sig" : "") + '" id="' + sec.id + '" data-section>' +
       '<header class="section-head">' +
