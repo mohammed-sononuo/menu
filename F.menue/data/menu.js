@@ -71,7 +71,7 @@ window.MENU = {
       id: "icecream", tab: "food", ar: "آيس كريم", en: "Ice Cream", icon: "i-cocktail", type: "single", art: "ice-cream",
       items: [
         { ar: "آيس كريم", en: "Ice Cream", price: 20 },
-        { ar: "آيس كريم إكسترا", en: "Ice Cream Extra", price: 25 }
+        { ar: "آيس كريم إكسترا", en: "Ice Cream Extra", price: 25, note: "إضافة كاشو وعسل" }
       ]
     },
     {
