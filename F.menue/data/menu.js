@@ -30,14 +30,14 @@ window.MENU = {
       items: [
         { ar: "كريب ساندويش", en: "Crepe Sandwich", price: 12 },
         { ar: "كريب", en: "Crepe", price: 20 },
-        { ar: "كريب مقطع", en: "Sliced Crepe", price: 25 },
+        { ar: "كريب مقطع", en: "Sliced Crepe", price: 22 },
         { ar: "كريب كندر", en: "Crepe Kinder", price: 25 },
         { ar: "كريب أوريو", en: "Crepe Oreo", price: 25 },
         { ar: "كريب لوتس", en: "Crepe Lotus", price: 25 },
         { ar: "كريب بستاشيو", en: "Crepe Pistachio", price: 25 },
         { ar: "كريب بون بون", en: "Crepe Bon Bon", price: 25 },
         { ar: "كريب الفصول الأربعة", en: "Crepe Four Seasons", price: 28 },
-        { ar: "كريب فخفخينا (فواكه + آيس كريم)", en: "Crepe Fakhfakhena – Fruit & Ice Cream", price: 38 },
+        { ar: "كريب فخفخينا (فواكه + آيس كريم)", en: "Crepe Fakhfakhena – Fruit & Ice Cream", price: 40 },
         { ar: "كريب دبي", en: "Crepe Dubai", price: 35 }
       ]
     },
@@ -46,7 +46,7 @@ window.MENU = {
       items: [
         { ar: "بان كيك", en: "Pancake", price: 25 },
         { ar: "بان كيك الفصول الأربعة", en: "Pancake Four Seasons", price: 30 },
-        { ar: "بان كيك فخفخينا (فواكه + آيس كريم)", en: "Pancake Fakhfakhena – Fruit & Ice Cream", price: 38 }
+        { ar: "بان كيك فخفخينا (فواكه + آيس كريم)", en: "Pancake Fakhfakhena – Fruit & Ice Cream", price: 40 }
       ]
     },
     {
@@ -55,7 +55,7 @@ window.MENU = {
         { ar: "وافل", en: "Waffle", price: 25 },
         { ar: "وافل بلجيكي (عسل + آيس كريم)", en: "Belgian Waffle – Honey & Ice Cream", price: 25 },
         { ar: "وافل الفصول الأربعة", en: "Waffle Four Seasons", price: 30 },
-        { ar: "وافل فخفخينا (فواكه + آيس كريم)", en: "Waffle Fakhfakhena – Fruit & Ice Cream", price: 35 },
+        { ar: "وافل فخفخينا (فواكه + آيس كريم)", en: "Waffle Fakhfakhena – Fruit & Ice Cream", price: 40 },
         { ar: "أصابع وافل", en: "Waffle Fingers", price: 8, note: "للإصبع الواحد" }
       ]
     },
@@ -63,12 +63,14 @@ window.MENU = {
       id: "fashafish", tab: "food", ar: "فشافيش وميني بان كيك", en: "Fashafish & Mini Pancake", icon: "i-pancake", type: "sized",
       sizes: ["S", "M", "L"],
       items: [
-        { ar: "فشافيش", art: "fashafish", en: "Fashafish", prices: [10, 18, 30] },
-        { ar: "ميني بان كيك", art: "mini-pancake", en: "Mini Pancake", prices: [10, 15, 30] }
+        { ar: "فشافيش", art: "fashafish", en: "Fashafish", prices: [15, 20, 30] },
+        { ar: "ميني بان كيك", art: "mini-pancake", en: "Mini Pancake", prices: [15, 22, 30] }
       ]
     },
     {
       id: "hot", tab: "drinks", ar: "مشروبات ساخنة", en: "Hot Drinks", icon: "i-cup", type: "single",
+      addonsTop: true, // الإضافات بتظهر فوق الأصناف
+      addons: [{ ar: "إضافة حليب لاكتوز", price: 3 }],
       items: [
         { en: "Espresso", art: "espresso", price: 10 },
         { en: "Espresso Macchiato", art: "macchiato", price: 10 },
