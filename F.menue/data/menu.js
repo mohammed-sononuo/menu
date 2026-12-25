@@ -16,6 +16,7 @@ window.MENU = {
       id: "sandwiches", tab: "food", ar: "ساندويشات", en: "Sandwiches", icon: "i-sandwich", type: "sandwich",
       items: [
         { ar: "ساندويش بوراتا", art: "sandwich-burrata", ingredients: ["بوراتا", "طماطم كرزية", "جرجير", "ريحان طازج", "بيستو", "زيت زيتون", "ملح وفلفل أسود"] },
+        { ar: "ساندويش صدر وز", art: "sandwich-duck", ingredients: ["صدر وز مدخن", "جرجير", "تفاح أخضر", "جبنة كريمية خفيفة", "خردل ديجون", "عسل خفيف"] },
         { ar: "ساندويش صدر حبش مدخن", art: "sandwich-turkey", ingredients: ["صدر حبش مدخن", "جرجير", "جبنة موزاريلا", "طماطم", "خيار", "خردل ديجون", "صوص زبادي خفيف"] },
         { ar: "ساندويش تونا", art: "sandwich-tuna", ingredients: ["تونا", "خس", "ذرة", "خيار", "بصل أحمر", "طماطم", "صوص ليمون", "فلفل أسود"] },
         { ar: "ساندويش حلومي بيستو", art: "sandwich-halloumi", ingredients: ["حلومي مشوي", "بيستو", "جرجير", "طماطم مجففة", "طماطم كرزية", "زيت زيتون", "فلفل أسود"] },
@@ -64,13 +65,6 @@ window.MENU = {
       items: [
         { ar: "فشافيش", art: "fashafish", en: "Fashafish", prices: [10, 18, 30] },
         { ar: "ميني بان كيك", art: "mini-pancake", en: "Mini Pancake", prices: [10, 15, 30] }
-      ]
-    },
-    {
-      id: "icecream", tab: "food", ar: "آيس كريم", en: "Ice Cream", icon: "i-cocktail", type: "single", art: "ice-cream",
-      items: [
-        { ar: "آيس كريم", en: "Ice Cream", price: 20 },
-        { ar: "آيس كريم إكسترا", en: "Ice Cream Extra", price: 25, note: "إضافة كاشو وعسل" }
       ]
     },
     {
@@ -190,6 +184,13 @@ window.MENU = {
         { ar: "فراولة منجا", art: "shake-strawberry-mango", price: 20 },
         { ar: "بينا كولادا", art: "shake-pina-colada", price: 20 },
         { ar: "الوصفة المميزة", art: "shake-special", en: "Special Recipe", price: 20, special: true }
+      ]
+    },
+    {
+      id: "icecream", tab: "drinks", ar: "آيس كريم", en: "Ice Cream", icon: "i-cocktail", type: "single", art: "ice-cream",
+      items: [
+        { ar: "آيس كريم", en: "Ice Cream", price: 20 },
+        { ar: "آيس كريم إكسترا", en: "Ice Cream Extra", price: 25, note: "إضافة كاشو وعسل" }
       ]
     },
     {
