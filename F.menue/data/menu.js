@@ -1,6 +1,6 @@
 /*
   بيانات المينيو — عدّل الأسعار والأصناف من هون بس.
-  - price: سعر واحد
+  - price: سعر واحد (بيزبط كمان لصنف جوّا قسم إله أحجام)
   - prices: سعر لكل حجم بنفس ترتيب sizes للقسم، و null للحجم الي مش موجود
   - art: اسم الرسمة من مجلد images/illustrations (بدون .svg)
   - img: (اختياري) صورة حقيقية للصنف، مثلاً "images/dishes/crepe-lotus.jpg" — بتحل محل الرسمة وبتكبّر الكرت
@@ -68,6 +68,13 @@ window.MENU = {
       ]
     },
     {
+      id: "icecream", tab: "food", ar: "آيس كريم", en: "Ice Cream", icon: "i-cocktail", type: "single", art: "ice-cream",
+      items: [
+        { ar: "آيس كريم", en: "Ice Cream", price: 20 },
+        { ar: "آيس كريم إكسترا", en: "Ice Cream Extra", price: 25 }
+      ]
+    },
+    {
       id: "hot", tab: "drinks", ar: "مشروبات ساخنة", en: "Hot Drinks", icon: "i-cup", type: "sized",
       sizes: ["M", "L"],
       items: [
@@ -100,38 +107,36 @@ window.MENU = {
         { en: "Iced White Mocha", art: "iced-white-mocha", prices: [12, 16] },
         { en: "Iced Pistachio Latte", art: "iced-pistachio", prices: [12, 16] },
         { en: "Iced Vanilla Latte", art: "iced-vanilla", prices: [12, 16] },
-        { en: "Iced Coffee", art: "iced-coffee", prices: [10, 14] },
+        { en: "Iced Coffee", art: "iced-coffee", price: 12 },
         { en: "Iced Coffee Diet", art: "iced-coffee", prices: [12, 16] }
       ]
     },
     {
-      id: "fresh", tab: "drinks", ar: "فريش", en: "Fresh Juice", icon: "i-juice", type: "sized",
-      sizes: ["M", "L", "XL"],
+      id: "fresh", tab: "drinks", ar: "فريش", en: "Fresh Juice", icon: "i-juice", type: "single",
       items: [
-        { ar: "جزر", art: "juice-carrot", prices: [8, 10, 13] },
-        { ar: "تفاح", art: "juice-apple", prices: [10, 12, 15] },
-        { ar: "برتقال", art: "juice-orange", prices: [10, 12, 15] },
-        { ar: "جريب فروت", art: "juice-grapefruit", prices: [10, 12, 15] },
-        { ar: "ليمون", art: "juice-lemon", prices: [10, 12, 15] },
-        { ar: "ليمون ونعنع", art: "juice-lemon-mint", prices: [10, 12, 15] },
-        { ar: "رمان", art: "juice-pomegranate", prices: [12, 14, 18] },
-        { ar: "فراولة", art: "juice-strawberry", prices: [14, 16, 20] },
-        { ar: "ليمون فراولة", art: "juice-lemon-strawberry", prices: [14, 16, 20] },
-        { ar: "برتقال فراولة", art: "juice-orange-strawberry", prices: [14, 16, 20] },
-        { ar: "منجا", art: "juice-mango", prices: [14, 16, 20] },
-        { ar: "أناناس", art: "juice-pineapple", prices: [14, 16, 20] },
-        { ar: "منجا وأناناس", art: "juice-mango-pineapple", prices: [14, 16, 20] },
-        { ar: "مكس مس فلورا", art: "juice-miss-flora", prices: [15, 17, 22] }
+        { ar: "جزر", art: "juice-carrot", price: 12 },
+        { ar: "تفاح", art: "juice-apple", price: 15 },
+        { ar: "برتقال", art: "juice-orange", price: 15 },
+        { ar: "جريب فروت", art: "juice-grapefruit", price: 15 },
+        { ar: "ليمون", art: "juice-lemon", price: 12 },
+        { ar: "ليمون ونعنع", art: "juice-lemon-mint", price: 15 },
+        { ar: "رمان", art: "juice-pomegranate", price: 15 },
+        { ar: "فراولة", art: "juice-strawberry", price: 18 },
+        { ar: "ليمون فراولة", art: "juice-lemon-strawberry", price: 18 },
+        { ar: "برتقال فراولة", art: "juice-orange-strawberry", price: 18 },
+        { ar: "منجا", art: "juice-mango", price: 18 },
+        { ar: "أناناس", art: "juice-pineapple", price: 18 },
+        { ar: "منجا وأناناس", art: "juice-mango-pineapple", price: 20 },
+        { ar: "مكس مس فلورا", art: "juice-miss-flora", price: 20 }
       ]
     },
     {
-      id: "smoothie", tab: "drinks", ar: "سموذي صحي", en: "Healthy Smoothies", icon: "i-glass", type: "sized",
-      sizes: ["M", "L", "XL"],
+      id: "smoothie", tab: "drinks", ar: "سموذي صحي", en: "Healthy Smoothies", icon: "i-glass", type: "single",
       items: [
-        { ar: "دايت", art: "smoothie-diet", prices: [14, 16, 20] },
-        { ar: "جيم", art: "smoothie-gym", prices: [14, 16, 20] },
-        { ar: "بريك فاست", art: "smoothie-breakfast", prices: [14, 16, 20] },
-        { ar: "بروتين", art: "smoothie-protein", prices: [null, 16, 20] }
+        { ar: "دايت", art: "smoothie-diet", price: 20 },
+        { ar: "جيم", art: "smoothie-gym", price: 20 },
+        { ar: "بريك فاست", art: "smoothie-breakfast", price: 20 },
+        { ar: "بروتين", art: "smoothie-protein", price: 20 }
       ]
     },
     {
@@ -143,60 +148,65 @@ window.MENU = {
       ]
     },
     {
-      id: "fakhfakhina", tab: "drinks", ar: "فخفخينا", en: "Fakhfakhina Cocktails", icon: "i-cocktail", type: "sized",
+      id: "fakhfakhina", tab: "drinks", ar: "فخفخينا", en: "Fakhfakhina Cocktails", icon: "i-cocktail", type: "single",
       signature: true,
-      sizes: ["M", "L", "XL"],
       items: [
-        { ar: "كوكتيل", art: "fakhfakhina", prices: [10, 13, 17] },
-        { ar: "كاشو وعسل", art: "fakh-cashew-honey", prices: [14, 16, 20] },
-        { ar: "قشطة وعسل", art: "fakh-cream-honey", prices: [12, 14, 18] },
-        { ar: "إكسترا", art: "fakh-extra", prices: [14, 16, 20] },
-        { ar: "قشطة كاشو عسل", art: "fakh-cream-cashew-honey", prices: [16, 20, 24] },
-        { ar: "أفوكادو", art: "fakh-avocado", prices: [14, 16, 20] },
-        { ar: "مصري", art: "fakh-masri", prices: [14, 16, 20] },
-        { ar: "موز وحليب", art: "banana-milk", prices: [10, 12, 15] },
-        { ar: "موز وحليب فراولة", art: "banana-strawberry", prices: [12, 15, 18] },
-        { ar: "موز وحليب تمر", art: "banana-date", prices: [12, 15, 18] },
-        { ar: "موز وحليب ومنجا", art: "banana-mango", prices: [12, 16, 20] },
-        { ar: "موز وحليب وعسل", art: "banana-honey", prices: [12, 16, 20] }
+        { ar: "كوكتيل صغير", art: "fakhfakhina", price: 12 },
+        { ar: "كوكتيل كبير", art: "fakhfakhina", price: 15 },
+        { ar: "كاشو وعسل", art: "fakh-cashew-honey", price: 20 },
+        { ar: "قشطة وعسل", art: "fakh-cream-honey", price: 18 },
+        { ar: "إكسترا", art: "fakh-extra", price: 20 },
+        { ar: "قشطة كاشو عسل صغير", art: "fakh-cream-cashew-honey", price: 15 },
+        { ar: "قشطة كاشو عسل كبير", art: "fakh-cream-cashew-honey", price: 20 },
+        { ar: "أفوكادو", art: "fakh-avocado", price: 20 },
+        { ar: "مصري", art: "fakh-masri", price: 20 },
+        { ar: "مصري إكسترا", art: "fakh-masri", price: 23 },
+        { ar: "موز وحليب", art: "banana-milk", price: 15 },
+        { ar: "موز وحليب فراولة", art: "banana-strawberry", price: 17 },
+        { ar: "موز وحليب تمر", art: "banana-date", price: 17 },
+        { ar: "موز وحليب ومنجا", art: "banana-mango", price: 17 },
+        { ar: "موز وحليب وعسل", art: "banana-honey", price: 17 },
+        { ar: "منجا بالحليب", art: "milk-mango", price: 20 },
+        { ar: "فراولة بالحليب", art: "milk-strawberry", price: 20 },
+        { ar: "منجا وفراولة بالحليب", art: "milk-mango-strawberry", price: 20 }
       ]
     },
     {
-      id: "milkshake", tab: "drinks", ar: "ميلك شيك", en: "Milkshake", icon: "i-milkshake", type: "sized",
-      sizes: ["M", "L", "XL"],
+      id: "milkshake", tab: "drinks", ar: "ميلك شيك", en: "Milkshake", icon: "i-milkshake", type: "single",
       items: [
-        { ar: "فانيلا وشوكولاتة", art: "shake-vanilla-choc", prices: [14, 16, 20] },
-        { ar: "أوريو", art: "milkshake-oreo", prices: [14, 16, 20] },
-        { ar: "جلاكسي", art: "shake-galaxy", prices: [14, 16, 20] },
-        { ar: "لوتس", art: "shake-lotus", prices: [14, 16, 20] },
-        { ar: "كندر", art: "shake-kinder", prices: [14, 16, 20] },
-        { ar: "سنيكرز", art: "shake-snickers", prices: [14, 16, 20] },
-        { ar: "نوتيلا", art: "shake-nutella", prices: [14, 16, 20] },
-        { ar: "بون بون", art: "shake-bonbon", prices: [14, 16, 20] },
-        { ar: "بستاشيو", art: "shake-pistachio", prices: [14, 16, 20] },
-        { ar: "مكس بيري", art: "shake-mixed-berry", prices: [14, 16, 20] },
-        { ar: "بلوبيري", art: "shake-blueberry", prices: [14, 16, 20] },
-        { ar: "بازوكا", art: "shake-bazooka", prices: [12, 16, 20] },
-        { ar: "كراميل", art: "shake-caramel", prices: [14, 16, 20] },
-        { ar: "ليمون ونعنع", art: "shake-lemon-mint", prices: [14, 16, 20] },
-        { ar: "فراولة منجا", art: "shake-strawberry-mango", prices: [14, 16, 20] },
-        { ar: "بينا كولادا", art: "shake-pina-colada", prices: [14, 16, 20] },
-        { ar: "الوصفة المميزة", art: "shake-special", en: "Special Recipe", prices: [14, 16, 20], special: true }
+        { ar: "فانيلا وشوكولاتة", art: "shake-vanilla-choc", price: 20 },
+        { ar: "أوريو", art: "milkshake-oreo", price: 20 },
+        { ar: "جلاكسي", art: "shake-galaxy", price: 20 },
+        { ar: "لوتس", art: "shake-lotus", price: 20 },
+        { ar: "كندر", art: "shake-kinder", price: 20 },
+        { ar: "سنيكرز", art: "shake-snickers", price: 20 },
+        { ar: "نوتيلا", art: "shake-nutella", price: 20 },
+        { ar: "بون بون", art: "shake-bonbon", price: 20 },
+        { ar: "بستاشيو", art: "shake-pistachio", price: 20 },
+        { ar: "مكس بيري", art: "shake-mixed-berry", price: 20 },
+        { ar: "بلوبيري", art: "shake-blueberry", price: 20 },
+        { ar: "بازوكا", art: "shake-bazooka", price: 20 },
+        { ar: "كراميل", art: "shake-caramel", price: 20 },
+        { ar: "ليمون ونعنع", art: "shake-lemon-mint", price: 20 },
+        { ar: "فراولة منجا", art: "shake-strawberry-mango", price: 20 },
+        { ar: "بينا كولادا", art: "shake-pina-colada", price: 20 },
+        { ar: "الوصفة المميزة", art: "shake-special", en: "Special Recipe", price: 20, special: true }
       ]
     },
     {
       // prices: [السعر العادي، سعر الطلاب] — خصم الطلاب studentDiscount بينطرح من كل سعر
       id: "hookah", tab: "hookah", ar: "أراجيل", en: "Shisha", icon: "i-hookah", type: "sized",
       sizes: ["عادي", "طلاب"], highlight: 1, studentDiscount: 10,
+      addons: [{ ar: "بربيش صحي", en: "Healthy hose", price: 5 }],
       items: [
-        { ar: "ليمون ونعنع", art: "hookah-lemon-mint", prices: [35, 25] },
-        { en: "Love 66", art: "hookah-love66", prices: [35, 25] },
-        { ar: "بطيخ ونعنع", art: "hookah-watermelon-mint", prices: [35, 25] },
-        { ar: "كيف", art: "hookah-kef", prices: [35, 25] },
-        { ar: "بلوبيري", art: "hookah-blueberry", prices: [35, 25] },
-        { ar: "تفاحتين مصري", art: "hookah-two-apples-egyptian", prices: [35, 25] },
-        { ar: "تفاحتين فاخر", art: "hookah-two-apples-fakher", prices: [35, 25] },
-        { ar: "تفاحتين نخلة", art: "hookah-two-apples-nakhla", prices: [40, 30] }
+        { ar: "ليمون ونعنع", art: "hookah-lemon-mint", prices: [30, 20] },
+        { en: "Love 66", art: "hookah-love66", prices: [30, 20] },
+        { ar: "بطيخ ونعنع", art: "hookah-watermelon-mint", prices: [30, 20] },
+        { ar: "كيف", art: "hookah-kef", prices: [30, 20] },
+        { ar: "بلوبيري", art: "hookah-blueberry", prices: [30, 20] },
+        { ar: "تفاحتين مصري", art: "hookah-two-apples-egyptian", prices: [30, 20] },
+        { ar: "تفاحتين فاخر", art: "hookah-two-apples-fakher", prices: [30, 20] },
+        { ar: "تفاحتين نخلة", art: "hookah-two-apples-nakhla", prices: [35, 25] }
       ]
     }
   ]
