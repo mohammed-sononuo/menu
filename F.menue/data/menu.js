@@ -198,7 +198,7 @@ window.MENU = {
       sizes: ["عادي", "طلاب"], highlight: 1, studentDiscount: 10,
       items: [
         { ar: "ليمون ونعنع", art: "hookah-lemon-mint", prices: [35, 25] },
-        { en: "Love 66", art: "hookah-love66", prices: [35, 25][35, 25] },
+        { en: "Love 66", art: "hookah-love66", prices: [35, 25] },
         { ar: "بطيخ ونعنع", art: "hookah-watermelon-mint", prices: [35, 25] },
         { ar: "كيف", art: "hookah-kef", prices: [35, 25] },
         { ar: "بلوبيري", art: "hookah-blueberry", prices: [35, 25] },
