@@ -75,7 +75,7 @@ window.MENU = {
         { en: "Americano", art: "americano", price: 12 },
         { en: "Cortado", art: "cortado", price: 12 },
         { en: "Flat White", art: "flat-white", price: 12 },
-        { en: "Cappuccino", art: "cappuccino", price: 14 },
+        { en: "Cappuccino", art: "cappuccino", price: 12 },
         { en: "Latte", art: "latte", price: 12 },
         { en: "Dark Mocha", art: "mocha", price: 14 },
         { en: "White Mocha", art: "white-mocha", price: 14 },
@@ -87,20 +87,19 @@ window.MENU = {
       ]
     },
     {
-      id: "iced", tab: "drinks", ar: "مشروبات باردة", en: "Iced Drinks", icon: "i-glass", type: "sized",
-      sizes: ["M", "L"],
+      id: "iced", tab: "drinks", ar: "مشروبات باردة", en: "Iced Drinks", icon: "i-glass", type: "single",
       items: [
-        { en: "Iced Latte", art: "iced-latte", prices: [10, 14] },
-        { en: "Iced Americano", art: "iced-americano", prices: [10, 14] },
-        { en: "Iced Spanish Latte", art: "iced-spanish", prices: [12, 16] },
-        { en: "Iced Caramel Latte", art: "iced-caramel", prices: [10, 14] },
-        { en: "Iced Salted Caramel Latte", art: "iced-salted-caramel", prices: [12, 16] },
-        { en: "Iced Mocha", art: "iced-mocha", prices: [12, 16] },
-        { en: "Iced White Mocha", art: "iced-white-mocha", prices: [12, 16] },
-        { en: "Iced Pistachio Latte", art: "iced-pistachio", prices: [12, 16] },
-        { en: "Iced Vanilla Latte", art: "iced-vanilla", prices: [12, 16] },
+        { en: "Iced Latte", art: "iced-latte", price: 14 },
+        { en: "Iced Americano", art: "iced-americano", price: 14 },
+        { en: "Iced Spanish Latte", art: "iced-spanish", price: 16 },
+        { en: "Iced Caramel Latte", art: "iced-caramel", price: 14 },
+        { en: "Iced Salted Caramel Latte", art: "iced-salted-caramel", price: 16 },
+        { en: "Iced Mocha", art: "iced-mocha", price: 16 },
+        { en: "Iced White Mocha", art: "iced-white-mocha", price: 16 },
+        { en: "Iced Pistachio Latte", art: "iced-pistachio", price: 16 },
+        { en: "Iced Vanilla Latte", art: "iced-vanilla", price: 16 },
         { en: "Iced Coffee", art: "iced-coffee", price: 12 },
-        { en: "Iced Coffee Diet", art: "iced-coffee", prices: [12, 16] }
+        { en: "Iced Coffee Diet", art: "iced-coffee", price: 16 }
       ]
     },
     {
